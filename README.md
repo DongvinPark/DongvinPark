@@ -52,6 +52,7 @@
 ## 개인/팀 프로젝트(최신순)
 |제목|한 줄<br>요약|핵심 기능<br>OR<br>역할|깃허브|완료일시<br>(기간)|
 |---|---|---|---|---|
+|STOMP Server in C++|Spring/STOMP 서버의 P99 Latency 개선하기|전체 개발 및 배포,<br>성능 테스트,<br>리팩토링|[링크](https://github.com/DongvinPark/StompServerInCpp)|2026.Nov.<br>(2 개월)|
 |Macro Economy Board|경제지표 그래프와 이벤트를 함께 그려주는 정적 [웹앱](https://d504z0jut0258.cloudfront.net/)|전체 개발 및 배포,<br>리팩토링|[링크](https://github.com/DongvinPark/MacroEconBoard)|2026.April.<br>(7 개월)|
 |Rtsp Server in C++|RTSP 스트리밍 서버 성능 개선시키기|전체 개발 및 배포,<br>성능 테스트,<br>리팩토링|[링크](https://github.com/DongvinPark/RtspServerInCpp)|2025.April.<br>(4 개월)|
 |ArtBubble|인스타그램 클론코딩(FE 2, BE 3)|게시물 추천 로직 개발,<br>쿼리 성능최적화,<br>리팩토링|[링크](https://github.com/DevTraces/BackEnd)|2023.Mar.<br>(2 개월)|
